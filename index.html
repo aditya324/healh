@@ -32,6 +32,9 @@
       href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
+    <!-- Latest Font Awesome CDN (v6.x) -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
     <!-- Font Awesome CSS -->
     <link rel="stylesheet" href="assets/fonts/font-awesome.min.css" />
     <link rel="stylesheet" href="assets/fonts/themify-icons.css" />
@@ -153,24 +156,31 @@
 }
 
 .audience-card__icon-wrapper {
-    width: 72px;
-    height: 72px;
-    margin: 0 auto 25px auto;
-    border-radius: 50%;
-    background: linear-gradient(135deg, var(--accent-light), #ffffff);
-    border: 1px solid var(--border-color);
+    width: 80px;
+    height: 80px;
     display: flex;
+    
     align-items: center;
     justify-content: center;
+    background-color: #f5f5f5; /* Optional */
+    border-radius: 50%; /* Optional */
+    overflow: hidden;
+    margin: 0 auto; /* Center the icon wrapper itself horizontally */
 }
-.audience-card__icon-wrapper i {
-    font-size: 32px;
-    color: var(--accent-deep);
+
+.audience-card__icon {
+    width: 60%;
+    height: 60%;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 15px;
 }
+
 
 .audience-card__title {
     font-size: 20px;
     font-weight: 600;
+    margin-top: 15px;
     color: var(--text-dark);
     margin-bottom: 10px;
 }
@@ -188,6 +198,26 @@
         opacity: 1;
         transform: translateY(0);
     }
+}
+
+
+
+.audience-card__icon-wrapper {
+    width: 80px; /* Adjust width as needed */
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f5f5f5; /* Optional: for visual boundary */
+    border-radius: 50%; /* Optional: make it circular */
+    overflow: hidden;
+}
+
+.audience-card__icon {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
 }
 
     </style>
@@ -736,7 +766,7 @@ We post your content across platforms — so you don’t have to.
         <div class="audience-grid">
             <div class="audience-card">
                 <div class="audience-card__icon-wrapper">
-                    <img src="" class="fa-solid fa-hospital" alt="">
+                    <img src="./assets/icons/hospital.png" class="audience-card__icon" alt="Hospital Icon">
                 </div>
                 <h3 class="audience-card__title">Super Speciality Hospitals</h3>
                 <p class="audience-card__description">Build a consistent brand voice across multiple departments.</p>
@@ -744,7 +774,7 @@ We post your content across platforms — so you don’t have to.
 
             <div class="audience-card">
                 <div class="audience-card__icon-wrapper">
-                    <img src="" class="fa-solid fa-hospital" alt="">
+                    <img src="./assets/icons/doctor (1).png" class="audience-card__icon" alt="Specialist Doctor Icon">
                 </div>
                 <h3 class="audience-card__title">Individual Specialists</h3>
                 <p class="audience-card__description">Establish yourself as a thought leader in your specific field.</p>
@@ -752,7 +782,7 @@ We post your content across platforms — so you don’t have to.
 
             <div class="audience-card">
                 <div class="audience-card__icon-wrapper">
-                 <img src="" class="fa-solid fa-hospital" alt="">
+                    <img src="./assets/icons/clinic.png" class="audience-card__icon" alt="Clinic Icon">
                 </div>
                 <h3 class="audience-card__title">Tier 2 & 3 City Clinics</h3>
                 <p class="audience-card__description">Access premium digital marketing at an affordable, one-time cost.</p>
@@ -760,7 +790,7 @@ We post your content across platforms — so you don’t have to.
 
             <div class="audience-card">
                 <div class="audience-card__icon-wrapper">
-                    <img src="" class="fa-solid fa-hospital" alt="">
+                    <img src="./assets/icons/home.png" class="audience-card__icon" alt="Nursing Home Icon">
                 </div>
                 <h3 class="audience-card__title">Nursing & Community Homes</h3>
                 <p class="audience-card__description">Engage your local community with trusted health information.</p>
@@ -768,11 +798,102 @@ We post your content across platforms — so you don’t have to.
 
             <div class="audience-card">
                 <div class="audience-card__icon-wrapper">
-                     <img src="" class="fa-solid fa-hospital" alt="">
+                    <img src="./assets/icons/doctor (2).png" class="audience-card__icon" alt="Digital Reach Icon">
                 </div>
                 <h3 class="audience-card__title">Digitally-Focused Doctors</h3>
                 <p class="audience-card__description">Get a powerful online presence without the day-to-day hassle.</p>
             </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section class="why-us-section">
+    <div class="container">
+        <div class="why-us__grid">
+            
+            <div class="why-us__content">
+                <span class="eyebrow-title">Why HealthIn Pocket?</span>
+                <h2 class="section-title">No Retainer. No Rework. Just Results.</h2>
+                <p class="section-description">
+                    Our system is designed as a one-time, all-inclusive solution. We provide everything you need for a full year of digital visibility, allowing you to focus on your practice, not on managing an agency.
+                </p>
+            </div>
+
+            <div class="why-us__features">
+                <ul class="feature-checklist">
+                    <li>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Built specifically for the needs of Indian Clinics.</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Runs silently in the background without disturbing your workflow.</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Zero technical knowledge or effort needed from the doctor.</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Multilingual content available (English + Regional Languages).</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-circle-check"></i>
+                        <span>Designed with doctor ethics, credibility, and patient trust in mind.</span>
+                    </li>
+                </ul>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+
+<section class="comprehensive-offer">
+    <div class="container">
+        <div class="offer-grid">
+            
+            <div class="offer-details">
+                <h2 class="offer-title">Get Everything in One Package</h2>
+                <p class="offer-price">
+                    <span class="value">Worth Over ₹3,00,000</span>
+                    <span class="price">Yours for Just ₹66,000 + GST</span>
+                </p>
+                <p class="offer-summary">
+                    A complete ₹3L+ package — delivered at just ₹66K + GST, without the monthly stress of retainers or agency follow-ups.
+                </p>
+                
+                <div class="offer-tagline">
+                    <h3>One-Time ₹66K. Full-Year Peace of Mind.</h3>
+                    <p>All your clinic’s digital needs — handled for the year.</p>
+                </div>
+
+                <ul class="value-pillars">
+                    <li>Verified content.</li>
+                    <li>Doctor-first strategy.</li>
+                    <li>Consistent visibility.</li>
+                </ul>
+
+                <p class="brand-statement">Powered by Doctors. Delivered by HealthIn Pocket.</p>
+            </div>
+
+            <div class="offer-checklist">
+                <h3 class="checklist-title">Everything Included in Your Kit:</h3>
+                <ul class="feature-checklist">
+                    <li><i class="fa-solid fa-circle-check"></i> 100+ Social Media Designs (All Specialties)</li>
+                    <li><i class="fa-solid fa-circle-check"></i> 40+ Videos – Reels, Voiceovers & Animations</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Scheduled Posting on FB, Insta & GMB</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Verified, Ethical, Doctor-Approved Content</li>
+                    <li><i class="fa-solid fa-circle-check"></i> All-India Festival & Health Day Creatives</li>
+                    <li><i class="fa-solid fa-circle-check"></i> One Free Ad Campaign Setup</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Exclusive WhatsApp Support Group</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Quarterly Webinars + Digital Reporting</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Referral Rewards & Bonus Content Packs</li>
+                </ul>
+            </div>
+
         </div>
     </div>
 </section>
@@ -965,7 +1086,7 @@ We post your content across platforms — so you don’t have to.
 	</section> -->
 
     <!-- START CASE STUDY  -->
-    <section class="our_work section-padding">
+    <!-- <section class="our_work section-padding">
       <div class="container-fluid">
         <div class="row">
           <div class="col-md-12 text-center">
@@ -1231,10 +1352,10 @@ We post your content across platforms — so you don’t have to.
           </div>
         </div>
       </div>
-    </section>
+    </section> -->
 
     <!-- START HOME -->
-    <section
+    <!-- <section
       data-stellar-background-ratio="0.3"
       class="counter_area counter_feature"
     >
@@ -1254,7 +1375,7 @@ We post your content across platforms — so you don’t have to.
               <h4>Patient-Trust Videos</h4>
             </div>
           </div>
-          <!-- END COL -->
+ 
           <div class="col-lg-3 col-sm-6 col-xs-12">
             <div class="single-project single-project-three">
               <span class="ti-pencil-alt"></span>
@@ -1262,7 +1383,7 @@ We post your content across platforms — so you don’t have to.
               <h4>In Business</h4>
             </div>
           </div>
-          <!-- END COL -->
+     
           <div class="col-lg-3 col-sm-6 col-xs-12">
             <div class="single-project single-project-four">
               <span class="ti-support"></span>
@@ -1270,12 +1391,12 @@ We post your content across platforms — so you don’t have to.
               <h4>Support Cases</h4>
             </div>
           </div>
-          <!-- END COL -->
+
         </div>
-        <!--- END ROW -->
+
       </div>
-      <!--- END CONTAINER -->
-    </section>
+
+    </section> -->
     <!-- END  HOME DESIGN -->
 
     <!-- START PROCESS -->
@@ -1302,7 +1423,7 @@ We post your content across platforms — so you don’t have to.
               </p>
             </div>
           </div>
-          <!-- END COL -->
+     
           <div class="col-lg-4 col-sm-4 col-xs-12">
             <div class="single_process">
               <div class="process_num">
@@ -1315,7 +1436,7 @@ We post your content across platforms — so you don’t have to.
               </p>
             </div>
           </div>
-          <!-- END COL -->
+      
           <div class="col-lg-4 col-sm-4 col-xs-12">
             <div class="single_process">
               <div class="process_num">
@@ -1328,11 +1449,11 @@ We post your content across platforms — so you don’t have to.
               </p>
             </div>
           </div>
-          <!-- END COL -->
+ 
         </div>
-        <!-- END ROW -->
+    
       </div>
-      <!-- END CONTAINER -->
+
     </section>
 
     <!-- <section class="quote_area section-padding">
